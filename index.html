@@ -1248,8 +1248,8 @@ html:not(.js) .rv [data-sc-cue], html:not(.js) .rv [data-sc-in], html:not(.js) .
 .rv .h4-title { position: absolute; z-index: 2; left: 5vw; top: 12vh; margin: 0; color: #fff; font-weight: 500; font-size: clamp(56px, 6.6vw, 112px); line-height: .9; letter-spacing: -.015em;
   text-shadow: 0 2px 24px rgba(16, 46, 82, .25); transform-origin: 0 0;
   transform: translate3d(0, calc(var(--sc-p, 0) * -4vh), 0) scale(calc(1 - var(--sc-p, 0) * .1)); opacity: calc(1 - var(--sc-p, 0) * .55); }
-.rv .h4-firs { position: absolute; z-index: 3; top: 0; left: 0; width: 100%; height: 124%; max-width: none; object-fit: cover; object-position: 50% 100%; transform-origin: 50% 100%;
-  transform: translate3d(0, calc(var(--sc-p, 0) * -20vh), 0) scale(calc(1 + var(--sc-p, 0) * .1)); }
+.rv .h4-firs { position: absolute; z-index: 3; top: 0; left: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 100%; transform-origin: 50% 100%;
+  transform: scale(calc(1 + var(--sc-p, 0) * .24)); }
 .rv .h4-mist { position: absolute; z-index: 4; left: -10%; right: -10%; bottom: -45%; height: 95%; pointer-events: none;
   background: radial-gradient(60% 55% at 30% 100%, rgba(244, 247, 250, .55), transparent 70%), radial-gradient(50% 45% at 85% 100%, rgba(244, 247, 250, .4), transparent 70%);
   transform: translate3d(0, calc(var(--sc-p, 0) * -22vh), 0); opacity: calc(.9 - var(--sc-p, 0) * .5); }
@@ -1285,9 +1285,9 @@ html:not(.js) .rv [data-sc-cue], html:not(.js) .rv [data-sc-in], html:not(.js) .
 .rv .exit-stage { background: var(--night); isolation: isolate; }
 .rv .ex-clear { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 62%;
   transform: scale(calc(1.3 - var(--sc-p, 1) * .3)); }
-.rv .ex-shade { position: absolute; inset: 0; background: radial-gradient(80% 70% at 55% 35%, #2A4A36 0%, #12281B 55%, #081209 100%); opacity: clamp(0, calc(1 - var(--sc-p, 1) * 1.35), 1); }
+.rv .ex-shade { position: absolute; inset: 0; background: radial-gradient(80% 70% at 55% 35%, #2A4A36 0%, #12281B 55%, #081209 100%); opacity: clamp(0, calc(1.2 - var(--sc-p, 1) * 1.5), 1); }
 .rv .ex-light { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen;
-  background: radial-gradient(55% 60% at 62% 18%, rgba(255, 236, 196, .55), transparent 70%); opacity: clamp(0, calc((var(--sc-p, 1) - .4) * 1.6), .6); }
+  background: radial-gradient(55% 60% at 61% 48%, rgba(255, 240, 210, .75), transparent 70%); opacity: min(clamp(0, calc((var(--sc-p, 1) - .45) * 5), 1), clamp(0, calc((.95 - var(--sc-p, 1)) * 3), 1)); }
 .rv .ex-forest { position: absolute; inset: 0; pointer-events: none; }
 .rv .fr { position: absolute; bottom: -6vh; width: auto; max-width: none; transform-origin: 50% 100%;
   transform: translate3d(calc(var(--sc-p, 1) * var(--dx)), calc(var(--sc-p, 1) * var(--dy, 0vh)), 0) scale(calc(1 + var(--sc-p, 1) * var(--ds))); }
@@ -1300,6 +1300,20 @@ html:not(.js) .rv [data-sc-cue], html:not(.js) .rv [data-sc-in], html:not(.js) .
 .rv .fr-near-c { left: 30vw;  height: 140vh; --dx: 82vw; --ds: .25; filter: blur(5px); }
 .rv .ex-scrim { position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(to top right, rgba(7, 17, 11, .94) 0%, rgba(7, 17, 11, .72) 30%, transparent 58%); opacity: clamp(0, calc((var(--sc-p, 1) - .45) * 3.5), 1); }
+
+/* ===== Higgsfield slojevi ===== */
+.rv .h4-back { position: absolute; z-index: 1; inset: 0; width: 100%; height: 108%; max-width: none; object-fit: cover; object-position: 50% 70%;
+  transform: translate3d(0, calc(var(--sc-p, 0) * -3vh), 0) scale(calc(1.02 + var(--sc-p, 0) * .04)); }
+.rv .exit-stage .ex-shade { z-index: 1; }
+.rv .ex-wood { position: absolute; z-index: 2; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 55%; transform-origin: 61% 52%;
+  transform: scale(calc(1 + var(--sc-p, 1) * 1.6)); opacity: clamp(0, calc((.78 - var(--sc-p, 1)) * 4), 1); }
+.rv .ex-branches { position: absolute; z-index: 3; inset: -6%; width: 112%; height: 112%; max-width: none; object-fit: cover; transform-origin: 50% 50%;
+  filter: brightness(.42) saturate(.8) blur(1.5px);
+  transform: scale(calc(1.05 + var(--sc-p, 1) * 1.5)); opacity: clamp(0, calc((.5 - var(--sc-p, 1)) * 4), 1); }
+.rv .ex-light { z-index: 3; }
+.rv .ex-scrim1 { position: absolute; inset: 0; pointer-events: none; z-index: 3;
+  background: radial-gradient(55% 55% at 18% 40%, rgba(7, 17, 11, .8) 0%, rgba(7, 17, 11, .45) 55%, transparent 80%);
+  opacity: clamp(0, calc((.42 - var(--sc-p, 1)) * 6), 1); }
 .rv .ex-scrim2 { position: absolute; inset: 0; pointer-events: none; z-index: 3;
   background: radial-gradient(48% 42% at 78% 50%, rgba(7, 17, 11, .82) 0%, rgba(7, 17, 11, .5) 50%, transparent 78%);
   opacity: min(clamp(0, calc((var(--sc-p, 0) - .2) * 6), 1), clamp(0, calc((.82 - var(--sc-p, 0)) * 6), 1)); }
@@ -1350,7 +1364,7 @@ html:not(.js) .rv .ex-1, html:not(.js) .rv .ex-2 { display: none; }
 /* ===== Mobilni kadrovi ===== */
 @media (max-width: 860px) {
   .rv .h4-title { top: 11vh; left: 20px; right: 20px; font-size: clamp(44px, 12.5vw, 64px); }
-  .rv .h4-firs { object-position: 38% 100%; }
+  .rv .h4-firs { object-position: 30% 100%; }
   .rv .h4-copy { left: 20px; right: 20px; bottom: 6vh; }
   .rv .h4-sub { font-size: 16px; }
   .rv .h4-scrim { background: linear-gradient(to top, rgba(9, 30, 20, .92) 0%, rgba(9, 30, 20, .7) 26%, rgba(9, 30, 20, .2) 48%, transparent 60%); }
@@ -1362,12 +1376,14 @@ html:not(.js) .rv .ex-1, html:not(.js) .rv .ex-2 { display: none; }
   .rv .fr-near-l { --dx: -150vw; } .rv .fr-near-r { --dx: 150vw; } .rv .fr-near-c { left: 10vw; --dx: 150vw; }
   .rv .fr-mid-l { --dx: -110vw; } .rv .fr-mid-r { --dx: 110vw; }
   .rv .ex-clear { object-position: 42% 60%; }
+  .rv .ex-wood { object-position: 58% 55%; }
   .rv .fr-far-l { left: 0; } .rv .fr-far-r { right: -6vw; }
   .rv .ex-1 { left: 20px; right: 20px; top: 22vh; max-width: none; }
   .rv .ex-2 { left: 20px; right: 20px; top: 46vh; text-align: left; max-width: none; }
   .rv .ex-3 { left: 20px; right: 20px; bottom: 7vh; }
   .rv .ex-scrim { background: linear-gradient(to top, rgba(7, 17, 11, .9) 0%, rgba(7, 17, 11, .6) 30%, transparent 58%); }
   .rv .ex-scrim2 { background: linear-gradient(to bottom, transparent 30%, rgba(7, 17, 11, .75) 50%, transparent 70%); }
+  .rv .ex-scrim1 { background: linear-gradient(to bottom, transparent 12%, rgba(7, 17, 11, .82) 22%, rgba(7, 17, 11, .82) 44%, transparent 56%); }
   .rv .welcome, .rv .hearth, .rv .chef, .rv .run, .rv .guests { padding: 90px 0 !important; }
   .rv .hearth-in, .rv .run-in { grid-template-columns: 1fr; gap: 40px; }
   .rv .run-media { width: 100%; max-width: 380px; }
@@ -1379,7 +1395,7 @@ html:not(.js) .rv .ex-1, html:not(.js) .rv .ex-2 { display: none; }
 /* ===== Manje pokreta: priča ostaje, kretanje odlazi ===== */
 @media (prefers-reduced-motion: reduce) {
   .rv .h4-title, .rv .h4-firs, .rv .h4-mist, .rv .h4-sky, .rv .ex-clear, .rv .r4-card { transform: none !important; }
-  .rv .fr { transform: none !important; opacity: clamp(0, calc(1 - var(--sc-p, 1) * 1.6), 1) !important; }
+  .rv .ex-wood, .rv .ex-branches, .rv .h4-back { transform: none !important; }
 }
 </style>
 </head>
@@ -1460,8 +1476,9 @@ html:not(.js) .rv .ex-1, html:not(.js) .rv .ex-2 { display: none; }
   <section class="hero h4" id="nebo" data-sc-act="pin" data-sc-span="1.6" data-t="light" data-scene="Nebo">
     <div class="sc-stage h4-stage">
       <div class="h4-sky" aria-hidden="true"></div>
+      <img class="h4-back" src="img/v4-sky.webp" alt="" width="1344" height="752" fetchpriority="high">
       <h1 class="h4-title">Tamo gdje jele<br>ljube nebo.</h1>
-      <img class="h4-firs" src="img/v4-firs-cut.webp" alt="Jele i ski staza ispod plavog neba na Jahorini" width="1800" height="1200" fetchpriority="high">
+      <img class="h4-firs" src="img/v4-firs2.webp" alt="Vrhovi jela pod snijegom ispod plavog neba na Jahorini" width="1344" height="752" fetchpriority="high">
       <div class="h4-mist" aria-hidden="true"></div>
       <div class="h4-scrim" aria-hidden="true"></div>
       <div class="h4-copy" data-sc-cue="0 0.55 0">
@@ -1519,17 +1536,11 @@ html:not(.js) .rv .ex-1, html:not(.js) .rv .ex-2 { display: none; }
       <img class="ex-clear" src="img/hero-kuca.jpg" alt="Kuća Rajska vrata sa terasom na čistini Rajske doline" width="2000" height="1104" loading="lazy" decoding="async">
       <div class="ex-shade" aria-hidden="true"></div>
       <div class="ex-light" aria-hidden="true"></div>
-      <div class="ex-forest" aria-hidden="true">
-        <img class="fr fr-far-l" src="img/v4-fir-a.webp" alt="" loading="lazy">
-        <img class="fr fr-far-r" src="img/v4-fir-b.webp" alt="" loading="lazy">
-        <img class="fr fr-mid-l" src="img/v4-fir-b.webp" alt="" loading="lazy">
-        <img class="fr fr-mid-r" src="img/v4-fir-a.webp" alt="" loading="lazy">
-        <img class="fr fr-near-l" src="img/v4-fir-a.webp" alt="" loading="lazy">
-        <img class="fr fr-near-r" src="img/v4-fir-b.webp" alt="" loading="lazy">
-        <img class="fr fr-near-c" src="img/v4-fir-a.webp" alt="" loading="lazy">
-      </div>
+      <img class="ex-wood" src="img/v4-forest.webp" alt="Staza kroz gustu šumu četinara prema svjetlu na čistini" width="1344" height="752" loading="lazy" decoding="async">
+      <img class="ex-branches" src="img/v4-branches.webp" alt="" width="1344" height="752" loading="lazy" decoding="async">
       <div class="ex-scrim" aria-hidden="true"></div>
       <div class="ex-scrim2" aria-hidden="true"></div>
+      <div class="ex-scrim1" aria-hidden="true"></div>
       <p class="ex-line ex-1" data-sc-cue="0 0.34 0">Do sedamdesetih godina prošlog vijeka, na ovom mjestu bio je izlaz iz guste šume četinara.</p>
       <p class="ex-line ex-2" data-sc-cue="0.3 0.66">Na čistinu Rajske doline.</p>
       <div class="ex-line ex-3" data-sc-cue="0.66 1 0.12 0">
